@@ -2,7 +2,7 @@
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: 2026-11-14 Sat 17:54:04 GMT+8
+! Last Modified: 2026-11-30 Mon 14:08:38 GMT+8
 
 ! HomePage: https://github.com/Loukky/gfwlist-by-loukky
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -2309,7 +2309,6 @@
 ||globalmuseumoncommunism.org
 ||globalnewstv.com.tw
 ||globalr2p.org
-||globalrescue.net
 ||globaltm.org
 ||globalvoices.org
 ||globalvoicesonline.org
@@ -2374,7 +2373,6 @@
 ||gstf.org
 ||gts-vpn.com
 ||guaguass.com
-||guancha.org
 ||guangming.com.my
 ||guardster.com
 ||guishan.org
@@ -2783,7 +2781,6 @@
 ||jihadology.net
 ||jiji.com
 ||jinbushe.org
-||jingpin.org
 ||jingsim.org
 ||jinpianwang.com
 ||jinroukong.com
@@ -2940,7 +2937,6 @@
 ||lerosua.org
 ||lesoir.be
 ||letscorp.net
-||lhakar.org
 ||lhasocialwork.org
 ||liangyou.net
 ||lianyue.net
@@ -4028,7 +4024,6 @@
 ||shop2000.com.tw
 ||shopee.tw
 ||shopping.com
-||showhaotu.com
 ||showtime.jp
 ||shuaiapi.com
 ||shutterstock.com
@@ -4203,7 +4198,6 @@
 ||strikingly.com
 ||stripchat.cam
 ||strongvpn.com
-||student.tw
 ||studentsforafreetibet.org
 ||studybuddhism.com
 ||stupidvideos.com
@@ -4263,7 +4257,6 @@
 ||tagwalk.com
 ||taipeitimes.com
 ||taisounds.com
-||taiwan-sex.com
 ||taiwanbible.com
 ||taiwancon.com
 ||taiwandaily.net
@@ -4316,6 +4309,7 @@
 ||tdm.com.mo
 ||tdtv.com.tw
 ||teamamericany.com
+||teamorouter.com
 ||techbang.com
 ||techcrunch.com
 ||technews.tw
@@ -4699,7 +4693,6 @@
 ||usagm.gov
 ||usaip.eu
 ||dalailama.usc.edu
-||usefreevpn.com
 ||usfk.mil
 ||ushmm.org
 ||usmart.hk
@@ -5149,7 +5142,6 @@
 ||yuvutu.com
 ||ywpw.com
 ||yx51.net
-||yyii.org
 ||yysub.net
 ||yzzk.com
 
