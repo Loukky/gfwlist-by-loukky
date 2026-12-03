@@ -2,7 +2,7 @@
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: 2026-11-30 Mon 14:08:38 GMT+8
+! Last Modified: 2026-12-04 Fri 01:59:16 GMT+8
 
 ! HomePage: https://github.com/Loukky/gfwlist-by-loukky
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -1623,6 +1623,7 @@
 ||cnyes.com
 ||coat.co.jp
 ||cobinhood.com
+||coderxi.com
 ||coinbase.com
 ||coinbene.com
 ||coinegg.com
