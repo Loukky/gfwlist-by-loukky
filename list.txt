@@ -2,7 +2,7 @@
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: 2026-12-04 Fri 01:59:16 GMT+8
+! Last Modified: 2026-12-16 Wed 00:53:40 GMT+8
 
 ! HomePage: https://github.com/Loukky/gfwlist-by-loukky
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -797,7 +797,6 @@
 ||gcc.ntu.edu.tw
 ||char.iis.sinica.edu.tw
 ||chardb.iis.sinica.edu.tw
-||xiaoxue.iis.sinica.edu.tw
 ||class.tn.edu.tw
 ||tyc.edu.tw
 
@@ -874,6 +873,7 @@
 ||51cg1.com
 ||51jav.org
 ||51luoben.com
+||51papaya.com
 ||521danmei.com
 ||5278.cc
 ||5299.tv
@@ -960,6 +960,7 @@
 ||agemys.net
 ||agnesb.fr
 ||ai.ls
+||aicu.cc
 ||aihub.top
 ||aiph.net
 ||airitilibrary.com
@@ -1102,6 +1103,7 @@
 ||areca-backup.org
 ||arena.ai
 ||arethusa.su
+||arhivach.ng
 ||arlingtoncemetery.mil
 ||army.mil
 ||art4tibet1998.org
@@ -1377,6 +1379,7 @@
 ||businessweek.com
 ||businessweekly.com.tw
 ||busytrade.com
+||buygpt.pro
 ||buzzfeed.com
 ||buzzhand.com
 ||buzzorange.com
@@ -1624,6 +1627,7 @@
 ||coat.co.jp
 ||cobinhood.com
 ||coderxi.com
+||cohere.com
 ||coinbase.com
 ||coinbene.com
 ||coinegg.com
@@ -1744,6 +1748,7 @@
 ||dalailamavisit.org.nz
 ||dalailamaworld.com
 ||daliulian.org
+||danmakus.com
 ||daolan.net
 ||download.dappcdn.com
 ||darmau.co
@@ -1854,6 +1859,7 @@
 ||dtic.mil
 ||dtku41.xyz
 ||dubox.com
+||duck.ai
 ||duckdns.org
 ||duckduckgo.com
 ||dudupro.com
@@ -2127,7 +2133,6 @@
 ||forbes.com
 ||foreignpolicy.com
 ||forum4hk.com
-||fotile.me
 ||video.foxbusiness.com
 ||foxgay.com
 ||fpmt.org
@@ -2228,6 +2233,7 @@
 ||gamebase.com.tw
 ||gamejolt.com
 ||gamer.com.tw
+||gamma.app
 ||gamousa.com
 ||ganges.com
 ||ganjing.com
@@ -2595,7 +2601,6 @@
 ||huping.net
 ||hurriyet.com.tr
 ||hut2.ru
-||hutianyi.net
 ||hutong9.net
 ||huyandex.com
 ||hwadzan.tw
@@ -2773,7 +2778,6 @@
 ||jdwsy.com
 ||jendow.com.tw
 ||jex.com
-||jhelab.org
 ||jiangweiping.com
 ||jiehua.cz
 ||jifangge.com
@@ -3148,7 +3152,6 @@
 ||microvpn.com
 ||middle-way.net
 ||midphoto.com
-||mihk.hk
 ||mihr.com
 ||i.mij.rip
 ||mikanani.me
@@ -3324,6 +3327,7 @@
 ||nengcard.com
 ||neo.com.tw
 ||neodb.social
+||neoforged.net
 ||nephobox.com
 ||go.nesnode.com
 ||netbirds.com
@@ -3420,7 +3424,6 @@
 ||now.com
 ||nownews.com
 ||npa.go.jp
-||npnt.me
 ||nrk.no
 ||me.ns.ci
 ||ntd.tv
@@ -3531,7 +3534,6 @@
 ||orgfree.com
 ||oricon.co.jp
 ||orientaldaily.com.my
-||orn.jp
 ||osfoora.com
 ||osm.tw
 ||osmand.net
@@ -3784,6 +3786,7 @@
 ||python.com.tw
 
 !--------------------QQ-------------------------
+||qgcmz.com
 ||qgirl.com.tw
 ||qi-gong.me
 ||qiandao.today
@@ -4122,6 +4125,7 @@
 ||sotwe.com
 ||bbs.sou-tong.org
 ||soul-plus.net
+||soulogic.com
 ||soundcloud.com
 ||soundofhope.kr
 ||soundofhope.org
@@ -4132,6 +4136,7 @@
 ||south-plus.org
 ||southnews.com.tw
 ||sowers.org.hk
+||spacedesk.net
 ||spankbang.com
 ||spankingtube.com
 ||spankwire.com
@@ -4154,7 +4159,6 @@
 ||sspanel.net
 ||sspanel.org
 ||ssr.tools
-||ssrshare.us
 ||sstm.moe
 ||sstmlt.moe
 ||sstmlt.net
@@ -4301,7 +4305,6 @@
 ||tbtemple.org.uk
 ||tbthouston.org
 ||tccwonline.org
-||tcewf.org
 ||tchrd.org
 ||tcmm.com.tw
 ||tcnynj.org
@@ -4356,6 +4359,7 @@
 ||thehun.net
 ||theinitium.com
 ||thelallantop.com
+||themoviedb.org
 ||thenewslens.com
 ||thepiratebay.ee
 ||thepiratebay.org
@@ -4497,6 +4501,7 @@
 ||topsy.com
 ||torguard.net
 ||torproject.org
+||torrentleech.org
 ||torrentprivacy.com
 ||torrentz.eu
 ||tortoisesvn.net
@@ -4622,7 +4627,6 @@
 ||twitturk.com
 ||twitturly.com
 ||twitvid.com
-||twiyia.com
 ||twnorth.org.tw
 ||twskype.com
 ||twt.tl
@@ -4634,6 +4638,7 @@
 ||tycool.com
 ||typekit.net
 ||typepad.com
+||typesafe.ai
 ||typeset.io
 
 !--------------------UU-------------------------
@@ -4705,7 +4710,6 @@
 ||uukanshu.com
 ||uvwxyz.xyz
 ||uwants.com
-||uyghur.co.uk
 ||uyghur-archive.com
 ||uyghur-j.org
 ||uyghuraa.org
@@ -4832,6 +4836,7 @@
 ||w.wiki
 ||waffle1999.com
 ||wahas.com
+||waifulabs.com
 ||waikeung.org
 ||wailaike.net
 ||walletconnect.org
@@ -5130,6 +5135,7 @@
 ||yourlust.com
 ||yourprivatevpn.com
 ||youversion.com
+||youversionapi.com
 ||youxu.info
 ||ytht.net
 ||yts.ag
@@ -5227,4 +5233,5 @@
 ||xn--4gq171p.com
 ||xn--90wwvt03e.com
 ||xn--czq75pvv1aj5c.org
+||xn--tiq30f9x7a5ym3tz.com
 ||xn--u2u927b.com
