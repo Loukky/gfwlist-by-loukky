@@ -2,7 +2,7 @@
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: 2026-12-16 Wed 01:06:56 GMT+8
+! Last Modified: 2026-12-16 Wed 16:57:55 GMT+8
 
 ! HomePage: https://github.com/Loukky/gfwlist-by-loukky
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -3211,6 +3211,7 @@
 ||mnews.tw
 ||mnewstv.com
 ||mobile01.com
+||mobilism.org
 ||moby.to
 ||mobypicture.com
 ||mofos.com
