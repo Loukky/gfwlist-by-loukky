@@ -2,7 +2,7 @@
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: 2026-12-16 Wed 16:57:55 GMT+8
+! Last Modified: 2026-12-26 Sat 16:00:37 GMT+8
 
 ! HomePage: https://github.com/Loukky/gfwlist-by-loukky
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -1619,7 +1619,6 @@
 ||cnd.org
 ||download.cnet.com
 ||cnex.org.cn
-||cnineu.com
 ||cnpolitics.org
 ||cnproxy.com
 ||cnt.com.tw
@@ -2201,7 +2200,6 @@
 ||ftv.com.tw
 ||ftvnews.com.tw
 ||fucd.com
-||fuckgfw.org
 ||fulione.com
 ||fulue.com
 ||funp.com
@@ -3085,7 +3083,6 @@
 ||matome-plus.net
 ||matrix.org
 ||matters.news
-||matters.town
 ||maxai.co
 ||maxing.jp
 ||mayimayi.com
@@ -4885,6 +4882,7 @@
 ||weiquanwang.org
 ||weisuo.ws
 ||weitt.us
+||welib.gl
 ||welovecock.com
 ||wemigrate.org
 ||wengewang.com
