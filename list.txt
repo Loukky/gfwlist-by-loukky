@@ -2,7 +2,7 @@
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: 2026-12-26 Sat 16:26:11 GMT+8
+! Last Modified: 2026-12-30 Wed 16:29:38 GMT+8
 
 ! HomePage: https://github.com/Loukky/gfwlist-by-loukky
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -842,7 +842,6 @@
 ||2047.name
 ||2047.one
 ||2049bbs.xyz
-||21andy.com
 ||21join.com
 ||21pron.com
 ||21sextury.com
@@ -2704,7 +2703,6 @@
 ||api.ipify.org
 ||ipjetable.net
 ||ipobar.com
-||ipoock.com
 ||ippotv.com
 ||iptv.com.tw
 ||ipvanish.com
@@ -2723,7 +2721,6 @@
 ||ismaelan.com
 ||ismalltits.com
 ||issuu.com
-||istef.info
 ||istiqlalhewer.com
 ||istockphoto.com
 ||isuntv.com
@@ -3197,7 +3194,6 @@
 ||thecenter.mit.edu
 ||mitbbs.com
 ||miuipolska.pl
-||mixero.com
 ||mixpod.com
 ||mixx.com
 ||mjj.today
@@ -4478,6 +4474,7 @@
 ||tinychat.com
 ||tma.co.jp
 ||tmagazine.com
+||tmgm.com
 ||tmpp.org
 ||tnaflix.com
 ||tnp.org
@@ -4829,6 +4826,7 @@
 ||vraiesagesse.net
 ||vrmtr.com
 ||vrsmash.com
+||vtmarkets.com
 ||vtunnel.com
 ||vyprvpn.com
 
